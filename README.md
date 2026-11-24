@@ -29,7 +29,7 @@ If a screenshot and these docs disagree, follow the screenshot and flag the drif
 
 | Page | What it covers | Source | Status |
 |---|---|---|---|
-| [Colour](docs/tokens-color.md) | 12-step ramps + 173 semantic colours, OKLCH | `tokens/colors.json` | Stable v1 |
+| [Colour](docs/tokens-color.md) | 12-step ramps, 21 alpha primitives for disabled states, 173 semantic colours, OKLCH | `tokens/colors.json` | Stable v1 |
 | [Typography](docs/tokens-typography.md) | 88 styles | `tokens/typography.json` | Stable v1 |
 | [Number](docs/tokens-number.md) | Space, radius, size, stroke | `tokens/number.json` | Stable v1 |
 | [Motion](docs/tokens-motion.md) | Durations, easing | `tokens/motion.json` | Stable v1 |
@@ -152,7 +152,7 @@ Pages: the site map is `app/src/docs/nav.js` (add a page there). `/foundations` 
 
 The HeyOz Figma file (`Heyoz - Design System V1`) holds every token as a Figma variable, created from this repository on 2026-11-19. The variables that were there before the repository, and their text styles, are deleted.
 
-- Collections: `Primitives` (73, hidden from publishing), `Color` (173, one mode, Dark; each an alias of a primitive), `Number` (49), `Typography` (74), `Effect` (7).
+- Collections: `Primitives` (94: 73 plus the 21 `alpha/*` of D-049, hidden from publishing), `Color` (173, one mode, Dark; each an alias of a primitive), `Number` (49), `Typography` (74), `Effect` (7).
 - Text styles: 88, named `role/size/weight` (`body/md/regular`).
 - Names are the token names (`fill/primary-hover`). Each variable carries its CSS name (`var(--fill-primary-hover)`) and is limited to the properties it belongs on.
 - Letter spacing is the one exception: Figma turns a bound number into pixels, so the `font/tracking/*` variables hold the percent for reference and the text styles carry it.

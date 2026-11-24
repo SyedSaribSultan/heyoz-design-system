@@ -2,7 +2,7 @@
 
 > Generated from `tokens/colors.json` by `app/scripts/build-tokens.mjs`. Do not edit.
 
-Mode **dark** · 6 ramps × 12 steps + white · 173 semantic tokens. Values are OKLCH `L C H`.
+Mode **dark** · 6 ramps × 12 steps + white + 21 alpha · 173 semantic tokens. Values are OKLCH `L C H`.
 
 ## The scale
 
@@ -25,6 +25,34 @@ Mode **dark** · 6 ramps × 12 steps + white · 173 semantic tokens. Values are 
 | `blue` | 260 | 0.1853 | #03060C | #060C17 | #0A1424 | #0E1B32 | #122340 | #162C4F | #193460 | #193C76 | #478CFF | #629DFF | #98BFFF | #E5EFFF |
 | `white` | – | – | #FFFFFF |
 
+## Alpha
+
+A primitive at a set opacity, named alpha/<colour>-<step>/<percent> (D-049). Only the disabled tokens use them: a disabled colour is its resting colour at 50%, so it dims on any surface instead of turning into a fixed grey. List a primitive under "of" to get its alpha.
+
+| Primitive | CSS variable | Of | Opacity | Hex |
+|---|---|---|---|---|
+| `alpha/gray-1/50` | `--alpha-gray-1-50` | `gray/1` | 50% | #07050580 |
+| `alpha/gray-2/50` | `--alpha-gray-2-50` | `gray/2` | 50% | #0E0C0B80 |
+| `alpha/gray-3/50` | `--alpha-gray-3-50` | `gray/3` | 50% | #15131280 |
+| `alpha/gray-4/50` | `--alpha-gray-4-50` | `gray/4` | 50% | #1D1B1A80 |
+| `alpha/gray-5/50` | `--alpha-gray-5-50` | `gray/5` | 50% | #26232280 |
+| `alpha/gray-6/50` | `--alpha-gray-6-50` | `gray/6` | 50% | #2E2C2B80 |
+| `alpha/gray-7/50` | `--alpha-gray-7-50` | `gray/7` | 50% | #37353380 |
+| `alpha/gray-9/50` | `--alpha-gray-9-50` | `gray/9` | 50% | #92908E80 |
+| `alpha/gray-11/50` | `--alpha-gray-11-50` | `gray/11` | 50% | #C0BDBB80 |
+| `alpha/gray-12/50` | `--alpha-gray-12-50` | `gray/12` | 50% | #F1EEEC80 |
+| `alpha/white/50` | `--alpha-white-50` | `white` | 50% | #FFFFFF80 |
+| `alpha/orange-9/50` | `--alpha-orange-9-50` | `orange/9` | 50% | #FF3D0180 |
+| `alpha/orange-10/50` | `--alpha-orange-10-50` | `orange/10` | 50% | #FF664580 |
+| `alpha/green-9/50` | `--alpha-green-9-50` | `green/9` | 50% | #00AC6280 |
+| `alpha/green-10/50` | `--alpha-green-10-50` | `green/10` | 50% | #3CB97480 |
+| `alpha/amber-9/50` | `--alpha-amber-9-50` | `amber/9` | 50% | #C0820080 |
+| `alpha/amber-10/50` | `--alpha-amber-10-50` | `amber/10` | 50% | #CC923580 |
+| `alpha/red-9/50` | `--alpha-red-9-50` | `red/9` | 50% | #FF383F80 |
+| `alpha/red-10/50` | `--alpha-red-10-50` | `red/10` | 50% | #FF635F80 |
+| `alpha/blue-9/50` | `--alpha-blue-9-50` | `blue/9` | 50% | #478CFF80 |
+| `alpha/blue-10/50` | `--alpha-blue-10-50` | `blue/10` | 50% | #629DFF80 |
+
 ## Semantic
 
 | Token | CSS variable | References | Hex |
@@ -44,23 +72,23 @@ Mode **dark** · 6 ramps × 12 steps + white · 173 semantic tokens. Values are 
 | `fill/primary` | `--fill-primary` | `gray/2` | #0E0C0B |
 | `fill/primary-hover` | `--fill-primary-hover` | `gray/3` | #151312 |
 | `fill/primary-active` | `--fill-primary-active` | `gray/4` | #1D1B1A |
-| `fill/primary-disabled` | `--fill-primary-disabled` | `gray/1` | #070505 |
+| `fill/primary-disabled` | `--fill-primary-disabled` | `alpha/gray-2/50` | #0E0C0B80 |
 | `fill/secondary` | `--fill-secondary` | `gray/3` | #151312 |
 | `fill/secondary-hover` | `--fill-secondary-hover` | `gray/4` | #1D1B1A |
 | `fill/secondary-active` | `--fill-secondary-active` | `gray/5` | #262322 |
-| `fill/secondary-disabled` | `--fill-secondary-disabled` | `gray/2` | #0E0C0B |
+| `fill/secondary-disabled` | `--fill-secondary-disabled` | `alpha/gray-3/50` | #15131280 |
 | `fill/tertiary` | `--fill-tertiary` | `gray/4` | #1D1B1A |
 | `fill/tertiary-hover` | `--fill-tertiary-hover` | `gray/5` | #262322 |
 | `fill/tertiary-active` | `--fill-tertiary-active` | `gray/6` | #2E2C2B |
-| `fill/tertiary-disabled` | `--fill-tertiary-disabled` | `gray/3` | #151312 |
+| `fill/tertiary-disabled` | `--fill-tertiary-disabled` | `alpha/gray-4/50` | #1D1B1A80 |
 | `fill/elevated` | `--fill-elevated` | `gray/5` | #262322 |
 | `fill/elevated-hover` | `--fill-elevated-hover` | `gray/6` | #2E2C2B |
 | `fill/elevated-active` | `--fill-elevated-active` | `gray/7` | #373533 |
-| `fill/elevated-disabled` | `--fill-elevated-disabled` | `gray/4` | #1D1B1A |
+| `fill/elevated-disabled` | `--fill-elevated-disabled` | `alpha/gray-5/50` | #26232280 |
 | `fill/inverse` | `--fill-inverse` | `gray/12` | #F1EEEC |
 | `fill/inverse-hover` | `--fill-inverse-hover` | `white` | #FFFFFF |
 | `fill/inverse-active` | `--fill-inverse-active` | `gray/11` | #C0BDBB |
-| `fill/inverse-disabled` | `--fill-inverse-disabled` | `gray/9` | #92908E |
+| `fill/inverse-disabled` | `--fill-inverse-disabled` | `alpha/gray-12/50` | #F1EEEC80 |
 | `fill/brand` | `--fill-brand` | `orange/9` | #FF3D01 |
 | `fill/brand-hover` | `--fill-brand-hover` | `orange/10` | #FF6645 |
 | `fill/brand-active` | `--fill-brand-active` | `orange/8` | #741600 |
@@ -102,47 +130,47 @@ Mode **dark** · 6 ramps × 12 steps + white · 173 semantic tokens. Values are 
 | `fill/info-secondary-active` | `--fill-info-secondary-active` | `blue/5` | #122340 |
 | `fill/info-secondary-disabled` | `--fill-info-secondary-disabled` | `blue/2` | #060C17 |
 | `fill/fixed` | `--fill-fixed` | `white` | #FFFFFF |
-| `fill/fixed-disabled` | `--fill-fixed-disabled` | `gray/9` | #92908E |
+| `fill/fixed-disabled` | `--fill-fixed-disabled` | `alpha/white/50` | #FFFFFF80 |
 | `border/primary` | `--border-primary` | `gray/4` | #1D1B1A |
 | `border/primary-hover` | `--border-primary-hover` | `gray/5` | #262322 |
 | `border/primary-active` | `--border-primary-active` | `gray/6` | #2E2C2B |
-| `border/primary-disabled` | `--border-primary-disabled` | `gray/3` | #151312 |
+| `border/primary-disabled` | `--border-primary-disabled` | `alpha/gray-4/50` | #1D1B1A80 |
 | `border/secondary` | `--border-secondary` | `gray/5` | #262322 |
 | `border/secondary-hover` | `--border-secondary-hover` | `gray/6` | #2E2C2B |
 | `border/secondary-active` | `--border-secondary-active` | `gray/7` | #373533 |
-| `border/secondary-disabled` | `--border-secondary-disabled` | `gray/4` | #1D1B1A |
+| `border/secondary-disabled` | `--border-secondary-disabled` | `alpha/gray-5/50` | #26232280 |
 | `border/tertiary` | `--border-tertiary` | `gray/6` | #2E2C2B |
 | `border/tertiary-hover` | `--border-tertiary-hover` | `gray/7` | #373533 |
 | `border/tertiary-active` | `--border-tertiary-active` | `gray/8` | #403E3C |
-| `border/tertiary-disabled` | `--border-tertiary-disabled` | `gray/5` | #262322 |
+| `border/tertiary-disabled` | `--border-tertiary-disabled` | `alpha/gray-6/50` | #2E2C2B80 |
 | `border/elevated` | `--border-elevated` | `gray/7` | #373533 |
 | `border/elevated-hover` | `--border-elevated-hover` | `gray/8` | #403E3C |
 | `border/elevated-active` | `--border-elevated-active` | `gray/8` | #403E3C |
-| `border/elevated-disabled` | `--border-elevated-disabled` | `gray/6` | #2E2C2B |
+| `border/elevated-disabled` | `--border-elevated-disabled` | `alpha/gray-7/50` | #37353380 |
 | `border/inverse` | `--border-inverse` | `gray/12` | #F1EEEC |
 | `border/inverse-hover` | `--border-inverse-hover` | `white` | #FFFFFF |
 | `border/inverse-active` | `--border-inverse-active` | `gray/11` | #C0BDBB |
-| `border/inverse-disabled` | `--border-inverse-disabled` | `gray/9` | #92908E |
+| `border/inverse-disabled` | `--border-inverse-disabled` | `alpha/gray-12/50` | #F1EEEC80 |
 | `border/brand` | `--border-brand` | `orange/9` | #FF3D01 |
 | `border/brand-hover` | `--border-brand-hover` | `orange/10` | #FF6645 |
 | `border/brand-active` | `--border-brand-active` | `orange/8` | #741600 |
-| `border/brand-disabled` | `--border-brand-disabled` | `orange/7` | #611807 |
+| `border/brand-disabled` | `--border-brand-disabled` | `alpha/orange-9/50` | #FF3D0180 |
 | `border/success` | `--border-success` | `green/9` | #00AC62 |
 | `border/success-hover` | `--border-success-hover` | `green/10` | #3CB974 |
 | `border/success-active` | `--border-success-active` | `green/8` | #004C28 |
-| `border/success-disabled` | `--border-success-disabled` | `green/7` | #0A4024 |
+| `border/success-disabled` | `--border-success-disabled` | `alpha/green-9/50` | #00AC6280 |
 | `border/warning` | `--border-warning` | `amber/9` | #C08200 |
 | `border/warning-hover` | `--border-warning-hover` | `amber/10` | #CC9235 |
 | `border/warning-active` | `--border-warning-active` | `amber/8` | #563700 |
-| `border/warning-disabled` | `--border-warning-disabled` | `amber/7` | #483008 |
+| `border/warning-disabled` | `--border-warning-disabled` | `alpha/amber-9/50` | #C0820080 |
 | `border/critical` | `--border-critical` | `red/9` | #FF383F |
 | `border/critical-hover` | `--border-critical-hover` | `red/10` | #FF635F |
 | `border/critical-active` | `--border-critical-active` | `red/8` | #760F15 |
-| `border/critical-disabled` | `--border-critical-disabled` | `red/7` | #611617 |
+| `border/critical-disabled` | `--border-critical-disabled` | `alpha/red-9/50` | #FF383F80 |
 | `border/info` | `--border-info` | `blue/9` | #478CFF |
 | `border/info-hover` | `--border-info-hover` | `blue/10` | #629DFF |
 | `border/info-active` | `--border-info-active` | `blue/8` | #193C76 |
-| `border/info-disabled` | `--border-info-disabled` | `blue/7` | #193460 |
+| `border/info-disabled` | `--border-info-disabled` | `alpha/blue-9/50` | #478CFF80 |
 | `border/focus` | `--border-focus` | `gray/8` | #403E3C |
 | `border/focus-inverse` | `--border-focus-inverse` | `gray/1` | #070505 |
 | `border/brand-secondary` | `--border-brand-secondary` | `orange/6` | #50160A |
@@ -152,40 +180,40 @@ Mode **dark** · 6 ramps × 12 steps + white · 173 semantic tokens. Values are 
 | `content/primary` | `--content-primary` | `gray/12` | #F1EEEC |
 | `content/secondary` | `--content-secondary` | `gray/11` | #C0BDBB |
 | `content/tertiary` | `--content-tertiary` | `gray/9` | #92908E |
-| `content/primary-disabled` | `--content-primary-disabled` | `gray/8` | #403E3C |
-| `content/secondary-disabled` | `--content-secondary-disabled` | `gray/8` | #403E3C |
-| `content/tertiary-disabled` | `--content-tertiary-disabled` | `gray/8` | #403E3C |
+| `content/primary-disabled` | `--content-primary-disabled` | `alpha/gray-12/50` | #F1EEEC80 |
+| `content/secondary-disabled` | `--content-secondary-disabled` | `alpha/gray-11/50` | #C0BDBB80 |
+| `content/tertiary-disabled` | `--content-tertiary-disabled` | `alpha/gray-9/50` | #92908E80 |
 | `content/link` | `--content-link` | `orange/10` | #FF6645 |
 | `content/link-hover` | `--content-link-hover` | `orange/11` | #FFA28C |
 | `content/selected` | `--content-selected` | `orange/10` | #FF6645 |
 | `content/inverse-primary` | `--content-inverse-primary` | `gray/1` | #070505 |
 | `content/inverse-secondary` | `--content-inverse-secondary` | `gray/4` | #1D1B1A |
-| `content/inverse-primary-disabled` | `--content-inverse-primary-disabled` | `gray/9` | #92908E |
-| `content/inverse-secondary-disabled` | `--content-inverse-secondary-disabled` | `gray/9` | #92908E |
+| `content/inverse-primary-disabled` | `--content-inverse-primary-disabled` | `alpha/gray-1/50` | #07050580 |
+| `content/inverse-secondary-disabled` | `--content-inverse-secondary-disabled` | `alpha/gray-4/50` | #1D1B1A80 |
 | `content/fixed-primary` | `--content-fixed-primary` | `gray/1` | #070505 |
 | `content/fixed-inverse` | `--content-fixed-inverse` | `white` | #FFFFFF |
-| `content/fixed-primary-disabled` | `--content-fixed-primary-disabled` | `gray/9` | #92908E |
-| `content/fixed-inverse-disabled` | `--content-fixed-inverse-disabled` | `gray/9` | #92908E |
+| `content/fixed-primary-disabled` | `--content-fixed-primary-disabled` | `alpha/gray-1/50` | #07050580 |
+| `content/fixed-inverse-disabled` | `--content-fixed-inverse-disabled` | `alpha/white/50` | #FFFFFF80 |
 | `content/brand` | `--content-brand` | `orange/10` | #FF6645 |
 | `content/brand-hover` | `--content-brand-hover` | `orange/11` | #FFA28C |
 | `content/brand-active` | `--content-brand-active` | `orange/9` | #FF3D01 |
-| `content/brand-disabled` | `--content-brand-disabled` | `orange/7` | #611807 |
+| `content/brand-disabled` | `--content-brand-disabled` | `alpha/orange-10/50` | #FF664580 |
 | `content/success` | `--content-success` | `green/10` | #3CB974 |
 | `content/success-hover` | `--content-success-hover` | `green/11` | #88D1A2 |
 | `content/success-active` | `--content-success-active` | `green/9` | #00AC62 |
-| `content/success-disabled` | `--content-success-disabled` | `green/7` | #0A4024 |
+| `content/success-disabled` | `--content-success-disabled` | `alpha/green-10/50` | #3CB97480 |
 | `content/warning` | `--content-warning` | `amber/10` | #CC9235 |
 | `content/warning-hover` | `--content-warning-hover` | `amber/11` | #DEB67F |
 | `content/warning-active` | `--content-warning-active` | `amber/9` | #C08200 |
-| `content/warning-disabled` | `--content-warning-disabled` | `amber/7` | #483008 |
+| `content/warning-disabled` | `--content-warning-disabled` | `alpha/amber-10/50` | #CC923580 |
 | `content/critical` | `--content-critical` | `red/10` | #FF635F |
 | `content/critical-hover` | `--content-critical-hover` | `red/11` | #FFA098 |
 | `content/critical-active` | `--content-critical-active` | `red/9` | #FF383F |
-| `content/critical-disabled` | `--content-critical-disabled` | `red/7` | #611617 |
+| `content/critical-disabled` | `--content-critical-disabled` | `alpha/red-10/50` | #FF635F80 |
 | `content/info` | `--content-info` | `blue/10` | #629DFF |
 | `content/info-hover` | `--content-info-hover` | `blue/11` | #98BFFF |
 | `content/info-active` | `--content-info-active` | `blue/9` | #478CFF |
-| `content/info-disabled` | `--content-info-disabled` | `blue/7` | #193460 |
+| `content/info-disabled` | `--content-info-disabled` | `alpha/blue-10/50` | #629DFF80 |
 | `content/brand-inverse` | `--content-brand-inverse` | `orange/8` | #741600 |
 | `content/success-inverse` | `--content-success-inverse` | `green/8` | #004C28 |
 | `content/warning-inverse` | `--content-warning-inverse` | `amber/8` | #563700 |
@@ -197,8 +225,8 @@ Mode **dark** · 6 ramps × 12 steps + white · 173 semantic tokens. Values are 
 | `content/on-critical` | `--content-on-critical` | `white` | #FFFFFF |
 | `content/on-info` | `--content-on-info` | `white` | #FFFFFF |
 | `content/on-inverse` | `--content-on-inverse` | `gray/1` | #070505 |
-| `content/on-brand-disabled` | `--content-on-brand-disabled` | `gray/9` | #92908E |
-| `content/on-success-disabled` | `--content-on-success-disabled` | `gray/9` | #92908E |
-| `content/on-warning-disabled` | `--content-on-warning-disabled` | `gray/9` | #92908E |
-| `content/on-critical-disabled` | `--content-on-critical-disabled` | `gray/9` | #92908E |
-| `content/on-info-disabled` | `--content-on-info-disabled` | `gray/9` | #92908E |
+| `content/on-brand-disabled` | `--content-on-brand-disabled` | `alpha/white/50` | #FFFFFF80 |
+| `content/on-success-disabled` | `--content-on-success-disabled` | `alpha/white/50` | #FFFFFF80 |
+| `content/on-warning-disabled` | `--content-on-warning-disabled` | `alpha/white/50` | #FFFFFF80 |
+| `content/on-critical-disabled` | `--content-on-critical-disabled` | `alpha/white/50` | #FFFFFF80 |
+| `content/on-info-disabled` | `--content-on-info-disabled` | `alpha/white/50` | #FFFFFF80 |

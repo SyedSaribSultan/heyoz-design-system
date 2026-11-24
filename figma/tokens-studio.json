@@ -376,6 +376,155 @@
       "value": "#FFFFFF",
       "type": "color",
       "description": "oklch(1 0 0)"
+    },
+    "alpha": {
+      "gray-1": {
+        "50": {
+          "value": "#07050580",
+          "type": "color",
+          "description": "gray/1 at 50% opacity"
+        }
+      },
+      "gray-2": {
+        "50": {
+          "value": "#0E0C0B80",
+          "type": "color",
+          "description": "gray/2 at 50% opacity"
+        }
+      },
+      "gray-3": {
+        "50": {
+          "value": "#15131280",
+          "type": "color",
+          "description": "gray/3 at 50% opacity"
+        }
+      },
+      "gray-4": {
+        "50": {
+          "value": "#1D1B1A80",
+          "type": "color",
+          "description": "gray/4 at 50% opacity"
+        }
+      },
+      "gray-5": {
+        "50": {
+          "value": "#26232280",
+          "type": "color",
+          "description": "gray/5 at 50% opacity"
+        }
+      },
+      "gray-6": {
+        "50": {
+          "value": "#2E2C2B80",
+          "type": "color",
+          "description": "gray/6 at 50% opacity"
+        }
+      },
+      "gray-7": {
+        "50": {
+          "value": "#37353380",
+          "type": "color",
+          "description": "gray/7 at 50% opacity"
+        }
+      },
+      "gray-9": {
+        "50": {
+          "value": "#92908E80",
+          "type": "color",
+          "description": "gray/9 at 50% opacity"
+        }
+      },
+      "gray-11": {
+        "50": {
+          "value": "#C0BDBB80",
+          "type": "color",
+          "description": "gray/11 at 50% opacity"
+        }
+      },
+      "gray-12": {
+        "50": {
+          "value": "#F1EEEC80",
+          "type": "color",
+          "description": "gray/12 at 50% opacity"
+        }
+      },
+      "white": {
+        "50": {
+          "value": "#FFFFFF80",
+          "type": "color",
+          "description": "white at 50% opacity"
+        }
+      },
+      "orange-9": {
+        "50": {
+          "value": "#FF3D0180",
+          "type": "color",
+          "description": "orange/9 at 50% opacity"
+        }
+      },
+      "orange-10": {
+        "50": {
+          "value": "#FF664580",
+          "type": "color",
+          "description": "orange/10 at 50% opacity"
+        }
+      },
+      "green-9": {
+        "50": {
+          "value": "#00AC6280",
+          "type": "color",
+          "description": "green/9 at 50% opacity"
+        }
+      },
+      "green-10": {
+        "50": {
+          "value": "#3CB97480",
+          "type": "color",
+          "description": "green/10 at 50% opacity"
+        }
+      },
+      "amber-9": {
+        "50": {
+          "value": "#C0820080",
+          "type": "color",
+          "description": "amber/9 at 50% opacity"
+        }
+      },
+      "amber-10": {
+        "50": {
+          "value": "#CC923580",
+          "type": "color",
+          "description": "amber/10 at 50% opacity"
+        }
+      },
+      "red-9": {
+        "50": {
+          "value": "#FF383F80",
+          "type": "color",
+          "description": "red/9 at 50% opacity"
+        }
+      },
+      "red-10": {
+        "50": {
+          "value": "#FF635F80",
+          "type": "color",
+          "description": "red/10 at 50% opacity"
+        }
+      },
+      "blue-9": {
+        "50": {
+          "value": "#478CFF80",
+          "type": "color",
+          "description": "blue/9 at 50% opacity"
+        }
+      },
+      "blue-10": {
+        "50": {
+          "value": "#629DFF80",
+          "type": "color",
+          "description": "blue/10 at 50% opacity"
+        }
+      }
     }
   },
   "color": {
@@ -443,7 +592,7 @@
         "type": "color"
       },
       "primary-disabled": {
-        "value": "{gray.1}",
+        "value": "{alpha.gray-2.50}",
         "type": "color"
       },
       "secondary": {
@@ -459,7 +608,7 @@
         "type": "color"
       },
       "secondary-disabled": {
-        "value": "{gray.2}",
+        "value": "{alpha.gray-3.50}",
         "type": "color"
       },
       "tertiary": {
@@ -475,7 +624,7 @@
         "type": "color"
       },
       "tertiary-disabled": {
-        "value": "{gray.3}",
+        "value": "{alpha.gray-4.50}",
         "type": "color"
       },
       "elevated": {
@@ -491,7 +640,7 @@
         "type": "color"
       },
       "elevated-disabled": {
-        "value": "{gray.4}",
+        "value": "{alpha.gray-5.50}",
         "type": "color"
       },
       "inverse": {
@@ -507,7 +656,7 @@
         "type": "color"
       },
       "inverse-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.gray-12.50}",
         "type": "color"
       },
       "brand": {
@@ -675,7 +824,7 @@
         "type": "color"
       },
       "fixed-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.white.50}",
         "type": "color"
       }
     },
@@ -693,7 +842,7 @@
         "type": "color"
       },
       "primary-disabled": {
-        "value": "{gray.3}",
+        "value": "{alpha.gray-4.50}",
         "type": "color"
       },
       "secondary": {
@@ -709,7 +858,7 @@
         "type": "color"
       },
       "secondary-disabled": {
-        "value": "{gray.4}",
+        "value": "{alpha.gray-5.50}",
         "type": "color"
       },
       "tertiary": {
@@ -725,7 +874,7 @@
         "type": "color"
       },
       "tertiary-disabled": {
-        "value": "{gray.5}",
+        "value": "{alpha.gray-6.50}",
         "type": "color"
       },
       "elevated": {
@@ -741,7 +890,7 @@
         "type": "color"
       },
       "elevated-disabled": {
-        "value": "{gray.6}",
+        "value": "{alpha.gray-7.50}",
         "type": "color"
       },
       "inverse": {
@@ -757,7 +906,7 @@
         "type": "color"
       },
       "inverse-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.gray-12.50}",
         "type": "color"
       },
       "brand": {
@@ -773,7 +922,7 @@
         "type": "color"
       },
       "brand-disabled": {
-        "value": "{orange.7}",
+        "value": "{alpha.orange-9.50}",
         "type": "color"
       },
       "success": {
@@ -789,7 +938,7 @@
         "type": "color"
       },
       "success-disabled": {
-        "value": "{green.7}",
+        "value": "{alpha.green-9.50}",
         "type": "color"
       },
       "warning": {
@@ -805,7 +954,7 @@
         "type": "color"
       },
       "warning-disabled": {
-        "value": "{amber.7}",
+        "value": "{alpha.amber-9.50}",
         "type": "color"
       },
       "critical": {
@@ -821,7 +970,7 @@
         "type": "color"
       },
       "critical-disabled": {
-        "value": "{red.7}",
+        "value": "{alpha.red-9.50}",
         "type": "color"
       },
       "info": {
@@ -837,7 +986,7 @@
         "type": "color"
       },
       "info-disabled": {
-        "value": "{blue.7}",
+        "value": "{alpha.blue-9.50}",
         "type": "color"
       },
       "focus": {
@@ -879,15 +1028,15 @@
         "type": "color"
       },
       "primary-disabled": {
-        "value": "{gray.8}",
+        "value": "{alpha.gray-12.50}",
         "type": "color"
       },
       "secondary-disabled": {
-        "value": "{gray.8}",
+        "value": "{alpha.gray-11.50}",
         "type": "color"
       },
       "tertiary-disabled": {
-        "value": "{gray.8}",
+        "value": "{alpha.gray-9.50}",
         "type": "color"
       },
       "link": {
@@ -911,11 +1060,11 @@
         "type": "color"
       },
       "inverse-primary-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.gray-1.50}",
         "type": "color"
       },
       "inverse-secondary-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.gray-4.50}",
         "type": "color"
       },
       "fixed-primary": {
@@ -927,11 +1076,11 @@
         "type": "color"
       },
       "fixed-primary-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.gray-1.50}",
         "type": "color"
       },
       "fixed-inverse-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.white.50}",
         "type": "color"
       },
       "brand": {
@@ -947,7 +1096,7 @@
         "type": "color"
       },
       "brand-disabled": {
-        "value": "{orange.7}",
+        "value": "{alpha.orange-10.50}",
         "type": "color"
       },
       "success": {
@@ -963,7 +1112,7 @@
         "type": "color"
       },
       "success-disabled": {
-        "value": "{green.7}",
+        "value": "{alpha.green-10.50}",
         "type": "color"
       },
       "warning": {
@@ -979,7 +1128,7 @@
         "type": "color"
       },
       "warning-disabled": {
-        "value": "{amber.7}",
+        "value": "{alpha.amber-10.50}",
         "type": "color"
       },
       "critical": {
@@ -995,7 +1144,7 @@
         "type": "color"
       },
       "critical-disabled": {
-        "value": "{red.7}",
+        "value": "{alpha.red-10.50}",
         "type": "color"
       },
       "info": {
@@ -1011,7 +1160,7 @@
         "type": "color"
       },
       "info-disabled": {
-        "value": "{blue.7}",
+        "value": "{alpha.blue-10.50}",
         "type": "color"
       },
       "brand-inverse": {
@@ -1059,23 +1208,23 @@
         "type": "color"
       },
       "on-brand-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.white.50}",
         "type": "color"
       },
       "on-success-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.white.50}",
         "type": "color"
       },
       "on-warning-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.white.50}",
         "type": "color"
       },
       "on-critical-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.white.50}",
         "type": "color"
       },
       "on-info-disabled": {
-        "value": "{gray.9}",
+        "value": "{alpha.white.50}",
         "type": "color"
       }
     }

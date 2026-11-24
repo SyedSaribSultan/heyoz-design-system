@@ -142,11 +142,17 @@ Two kinds of inset stay measured from the outer edge: things centred in a fixed 
 *Why:* the switch read 1 inside the border horizontally and 2 vertically in code, and 3 and 2 in Figma, because the border ate the padding on one axis but not the other. One rule makes code and Figma agree everywhere.
 *Cost:* buttons, chips, fields and Segmented are 2 wider; Segmented, Menu, Popover, Toast and Tooltip are 2 taller; the side nav's brand picker is now exactly its 50 height (5 + 40 + 5); a 2xs chip's remove Button covers the border at its end.
 
+**D-049 · A disabled colour is its resting colour at 50%** · 2026-11-24
+33 disabled tokens (fills, borders, content) point at an alpha primitive: the primitive of their resting colour at 50% opacity, named `alpha/<colour>-<step>/50` (`content/primary-disabled` → `alpha/gray-12/50`). There are 21, listed under `alpha` in `tokens/colors.json`; CSS writes them as `oklch(L C H / 0.5)`. Ten disabled fills stay solid: the five colour fills (`gray/4`) and the five tinted ones (step 2 of their ramp). Only the disabled tokens use alpha, and 50% is the only step.
+*Why:* the design lead's review on 2026-11-19: the solid disabled greys looked wrong, and four inverse and fixed tokens all came out as `#92908E`. A solid grey cannot follow the surface under it; a colour at 50% can. The Figma variables were changed that day, so this is the one change that started in Figma (against D-002); the repository now matches it.
+*Cost:* a disabled colour has no single hex or contrast figure any more, it depends on what is under it. D-041's cost line (disabled-on borrows the Button's disabled colours because `fill/inverse-disabled` hid the mark) was written for the solid values and has not been looked at again.
+
 ---
 
 ## Open
 
-Nothing open.
+**Q-9 · Twelve disabled tokens set by rule** · 2026-11-24
+The old Figma system had an alpha version for 21 of the 33 tokens in D-049. The other twelve had none and were set by the same rule (resting colour at 50%): `fill/elevated-disabled`, `border/elevated-disabled`, `border/{success,warning,critical,info}-disabled`, `content/secondary-disabled`, `content/inverse-secondary-disabled` and `content/on-{brand,success,warning,critical,info}-disabled`. The owner has not confirmed them.
 
 ---
 

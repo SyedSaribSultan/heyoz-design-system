@@ -12,7 +12,7 @@ let data = null;
 const load = () => (data ??= Promise.all([import('@/tokens/tokens.resolved.json'), import('@/components/button-tokens')]).then(([{ default: t }, bt]) => ({
   t, bt,
   sem: new Map(t.semantic.map((s) => [s.name, s])),
-  prim: new Map([...t.ramps.flatMap((r) => r.steps), t.white].map((p) => [p.name, p])),
+  prim: new Map([...t.ramps.flatMap((r) => r.steps), t.white, ...t.alpha].map((p) => [p.name, p])),
   num: new Map(t.numbers.map((n) => [n.name, n])),
   typ: new Map(t.type.styles.map((s) => [`${s.role}/${s.size}`, s])),
 })));

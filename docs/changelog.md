@@ -13,6 +13,28 @@ Types: `feat` (new) · `fix` (correction) · `change` (alters existing behaviour
 
 ---
 
+## 2026-11-24
+
+```
+change(colour): disabled colours are the resting colour at 50% (D-049)
+
+Why:    Figma has had the disabled tokens on alpha since 2026-11-19 (design lead's review); the
+        repository still shipped the solid greys, so the docs site and the shadcn export
+        disagreed with Figma on 33 tokens.
+What:   tokens/colors.json: an `alpha` list of 21 primitives (alpha/<colour>-<step>/50) and 33
+        disabled tokens pointed at them. The build makes the alpha primitives, writes them to
+        tokens.css as oklch(L C H / 0.5), to tokens.resolved.json, docs/tokens-color.md (new
+        Alpha table) and figma/tokens-studio.json. Docs site: search and the inspector know the
+        alpha primitives; the Colour page's "exact steps" notes say "off" is rest at 50%.
+        Ten disabled fills stay solid. Q-9 opened: twelve of the 33 await the owner.
+Checks: build passes. The 21 primitives and 33 aliases equal the Tokens Studio file of the
+        Figma change (heyoz-disabled-alpha.tokens.json), value for value. All 33 are the
+        resting token's primitive at 50%. tokens.css: 33 lines changed, 21 added, no other
+        colour moved; components.css, the component docs and the shadcn export are unchanged.
+        npm test 29 of 29. Not checked: the pages in a browser, and the components' disabled
+        states by eye.
+```
+
 ## 2026-11-19
 
 - docs(figma): the `shadcn` collection is built in the Figma file: 51 colours, 8 radii and 3 fonts, each an alias of the HeyOz variable `exports/shadcn/map.json` names (59 of 59 checked against `exports/shadcn/globals.css`); the swatches and radius boxes in chapter 14 are linked to it. The Button chapter in Figma now shows nine types: `critical` added to the two state tables and to Colour details, and every row is linked to the tokens `components/button.json` names for that type and state.

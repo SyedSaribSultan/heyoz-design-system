@@ -89,9 +89,9 @@ export default function Colour() {
         <h3 className="d-sub type-label-lg-medium">Special sheets</h3>
         <Grid min={180}>{others.map((s) => <div className="d-card lit" key={s.name}><Swatch group="surface" s={s} /><Token info={`→ ${s.ref} · ${s.hex}`}>{s.name}</Token></div>)}</Grid>
       </Section>
-      <Section title="Fills" desc={<>The fill of anything you can press. Hover is one step lighter, pressed two. <Info info={`${n('fill')} fill tokens\nGray: pointing +1 shade, pressing +2, off −1\nColour: 9, pointing 10, pressing 8`}>The exact steps</Info></>}><StateTable group="fill" /></Section>
-      <Section title="Borders" desc={<>Borders sit two steps above the surface they are on, so the edge always shows. Hover is one step brighter, pressed two. <Info info={`${n('border')} border tokens\nborder/X is 2 shades above surface/X\nPointing +1, pressing +2, off −1\nfocus and selected are states in themselves: one token each`}>The exact steps</Info></>}><StateTable group="border" /></Section>
-      <Section title="Words and icons" desc={<>Text and icon colours, each shown on the background it belongs on. <Info info={`${n('content')} content tokens\nColour words: 10, pointing 11, pressing 9, off 7`}>The exact steps</Info></>}><StateTable group="content" /></Section>
+      <Section title="Fills" desc={<>The fill of anything you can press. Hover is one step lighter, pressed two. <Info info={`${n('fill')} fill tokens\nGray: pointing +1 shade, pressing +2, off the resting colour at 50%\nColour: 9, pointing 10, pressing 8, off gray/4`}>The exact steps</Info></>}><StateTable group="fill" /></Section>
+      <Section title="Borders" desc={<>Borders sit two steps above the surface they are on, so the edge always shows. Hover is one step brighter, pressed two. <Info info={`${n('border')} border tokens\nborder/X is 2 shades above surface/X\nPointing +1, pressing +2, off the resting colour at 50%\nfocus and selected are states in themselves: one token each`}>The exact steps</Info></>}><StateTable group="border" /></Section>
+      <Section title="Words and icons" desc={<>Text and icon colours, each shown on the background it belongs on. <Info info={`${n('content')} content tokens\nColour words: 10, pointing 11, pressing 9\nOff: the resting colour at 50%`}>The exact steps</Info></>}><StateTable group="content" /></Section>
     </DocPage>
   );
 }
